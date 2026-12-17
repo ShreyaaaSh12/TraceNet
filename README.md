@@ -77,7 +77,7 @@ This workflow complements the XGBoost classifier; it does not replace or retrain
 
 ## Project Resources
 
-- **GitHub:** https://github.com/ShreyaaaSh12/NitiShastra
+- **GitHub:** https://github.com/ShreyaaaSh12/TraceNet
 - **Kaggle:** https://www.kaggle.com/code/rheaam/tracenet
 - **Hugging Face:** https://huggingface.co/RheaaaaM/TraceNet-XGBoost
 
