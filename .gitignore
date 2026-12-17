@@ -1,0 +1,32 @@
+# Dataset files
+data/
+*.csv
+*.parquet
+*.jsonl
+
+# API keys and environment variables
+.env
+.env.*
+*.pem
+secrets/
+credentials.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model artifacts (keep public model on Hugging Face)
+*.joblib
+*.pkl
+*.h5
+
+# System files
+.DS_Store
+Thumbs.db
